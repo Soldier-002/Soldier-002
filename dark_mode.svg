@@ -1,39 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="985" height="620" font-family="Consolas,'Courier New', monospace" font-size="16px">
-<rect width="985" height="620" rx="15" fill="#161b22" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="540" font-family="Consolas,'Courier New', monospace" font-size="16px">
+<rect width="985" height="540" rx="15" fill="#161b22" stroke="#30363d"/>
 <text x="15" y="30" fill="#c9d1d9" font-size="10px" xml:space="preserve">
-<tspan x="15" y="122">                            :::::::::::</tspan>
-<tspan x="15" y="134">                        ::::::::::::::::::</tspan>
-<tspan x="15" y="146">                      ::::::::::::::::::::::</tspan>
-<tspan x="15" y="158">                     :::::::-=-------:-::::::</tspan>
-<tspan x="15" y="170">                    :::::-=+*+=++=+#*+++=-::::</tspan>
-<tspan x="15" y="182">                    ::::=*++++*%#%%###*##*:::::</tspan>
-<tspan x="15" y="194">                    :::=**#*++*#%@%*+*#*+#-::::</tspan>
-<tspan x="15" y="206">                    :::*%##*+++*#%#+=+*#%#=::::</tspan>
-<tspan x="15" y="218">                    +=-#%%%%%###%%%%%%@@%%+:--</tspan>
-<tspan x="15" y="230">                   *%%+*%%%%#%#*%%#%%%@@%%+*%#+</tspan>
-<tspan x="15" y="242">                    %#*=#%%%#***#####%@%%++#%*</tspan>
-<tspan x="15" y="254">                     **-=*%#++* *##*+*%#+-*#+</tspan>
-<tspan x="15" y="266">                       :--*%%######%%%#=-:</tspan>
-<tspan x="15" y="278">                        ::=*#%%%##%%%*-:::</tspan>
-<tspan x="15" y="290">                        +-::-=======-::-*</tspan>
-<tspan x="15" y="302">                        ##=-:::::::::-+#@==@@@@</tspan>
-<tspan x="15" y="314">                    **%%+#%#*+==-==+*%%%#*@@@@@ #%@</tspan>
-<tspan x="15" y="326">                 #%%@%%@%**#%%####%%%%%##@@@@@@@@@@@</tspan>
-<tspan x="15" y="338">                 %@@%%%@@%#%#%%%%%%#%@%@@@@@@@%@@%%%</tspan>
-<tspan x="15" y="350">                #%@%@@%@@@#%@%##%@@@@%@@@@@%@%%@@%%@@%#</tspan>
-<tspan x="15" y="362">            *%%#%@@##%@@@@%@@@@@@@@%#%@@@@@@@@@@@%@@@@@@@%%*</tspan>
-<tspan x="15" y="374">        *%@@%@@##@@@%%@@@%#@@@@@@@%#@@@@@@@@@@@@%%@@@@@%@@@@@@*</tspan>
-<tspan x="15" y="386">     %@@%@@@@@@%%@@@@%%@@@#@@@@@@@%%@@@@@@@@@@@@#@@@%@@@@@@@@@@@</tspan>
-<tspan x="15" y="398">   %@@@@@@#%@@@%%@@@@@%@@@#@@@@@@@@%@@@@@@@@@@@@%%@@#@@%@@@@@@@@</tspan>
-<tspan x="15" y="410">  @@@@@@@@@#@@@@%@@@@@@@@%%@@+=%@@@@@%%%%@@@@@@@@%@#%@%@@@@@@@@@</tspan>
-<tspan x="15" y="422"> %@@@@@@@@%%@@@@@@@@@@%+@%%@@%#%%@%%@@*+*@@@@@@@@@@%@%@@@@@@@@@@</tspan>
-<tspan x="15" y="434"> @@@@@@@@@%%@@@%@@@##@%%@%**+++++=*@%*#%@#=+%@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="446">@@@@@@@@@%@#@@%%@@@%###%@%==+***#+%@++++##*@@%%@@@@@#@@@@@@@@@@@</tspan>
-<tspan x="15" y="458">@@@@@@@@@@@%%@#%@*+*%@+=@@*%@@@%%@@@#*+*=#@+#*#@@#@##@@@@@@@@@@@</tspan>
-<tspan x="15" y="470">@@@@@@@@@@@@*@##@@%*%=+*@%%%%@@%%@@@%#*+#-#%@@%%@##%@@@@@@@@@@@@</tspan>
-<tspan x="15" y="482">@@@@@@@@@@@@@%#*##*@=++=@@%-+@=-*@@@+=@++*=@***#@*#%%@@@@@@@@@@@</tspan>
-<tspan x="15" y="494">@@@@@@@@@@@@@@*+@@%@-*+*@%@-#*=-*@#@++@++*-@@@@%#****##%@@@@@@@@</tspan>
-<tspan x="15" y="506">@@@@@@@@@@@@@@#=%=#@=++*%=+=@++=*@*+=#%=*=+@*=*=*##**##%@@@@@@@@</tspan>
+<tspan x="15" y="82">                            :::::::::::</tspan>
+<tspan x="15" y="94">                        ::::::::::::::::::</tspan>
+<tspan x="15" y="106">                      ::::::::::::::::::::::</tspan>
+<tspan x="15" y="118">                     :::::::-=-------:-::::::</tspan>
+<tspan x="15" y="130">                    :::::-=+*+=++=+#*+++=-::::</tspan>
+<tspan x="15" y="142">                    ::::=*++++*%#%%###*##*:::::</tspan>
+<tspan x="15" y="154">                    :::=**#*++*#%@%*+*#*+#-::::</tspan>
+<tspan x="15" y="166">                    :::*%##*+++*#%#+=+*#%#=::::</tspan>
+<tspan x="15" y="178">                    +=-#%%%%%###%%%%%%@@%%+:--</tspan>
+<tspan x="15" y="190">                   *%%+*%%%%#%#*%%#%%%@@%%+*%#+</tspan>
+<tspan x="15" y="202">                    %#*=#%%%#***#####%@%%++#%*</tspan>
+<tspan x="15" y="214">                     **-=*%#++* *##*+*%#+-*#+</tspan>
+<tspan x="15" y="226">                       :--*%%######%%%#=-:</tspan>
+<tspan x="15" y="238">                        ::=*#%%%##%%%*-:::</tspan>
+<tspan x="15" y="250">                        +-::-=======-::-*</tspan>
+<tspan x="15" y="262">                        ##=-:::::::::-+#@==@@@@</tspan>
+<tspan x="15" y="274">                    **%%+#%#*+==-==+*%%%#*@@@@@ #%@</tspan>
+<tspan x="15" y="286">                 #%%@%%@%**#%%####%%%%%##@@@@@@@@@@@</tspan>
+<tspan x="15" y="298">                 %@@%%%@@%#%#%%%%%%#%@%@@@@@@@%@@%%%</tspan>
+<tspan x="15" y="310">                #%@%@@%@@@#%@%##%@@@@%@@@@@%@%%@@%%@@%#</tspan>
+<tspan x="15" y="322">            *%%#%@@##%@@@@%@@@@@@@@%#%@@@@@@@@@@@%@@@@@@@%%*</tspan>
+<tspan x="15" y="334">        *%@@%@@##@@@%%@@@%#@@@@@@@%#@@@@@@@@@@@@%%@@@@@%@@@@@@*</tspan>
+<tspan x="15" y="346">     %@@%@@@@@@%%@@@@%%@@@#@@@@@@@%%@@@@@@@@@@@@#@@@%@@@@@@@@@@@</tspan>
+<tspan x="15" y="358">   %@@@@@@#%@@@%%@@@@@%@@@#@@@@@@@@%@@@@@@@@@@@@%%@@#@@%@@@@@@@@</tspan>
+<tspan x="15" y="370">  @@@@@@@@@#@@@@%@@@@@@@@%%@@+=%@@@@@%%%%@@@@@@@@%@#%@%@@@@@@@@@</tspan>
+<tspan x="15" y="382"> %@@@@@@@@%%@@@@@@@@@@%+@%%@@%#%%@%%@@*+*@@@@@@@@@@%@%@@@@@@@@@@</tspan>
+<tspan x="15" y="394"> @@@@@@@@@%%@@@%@@@##@%%@%**+++++=*@%*#%@#=+%@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="15" y="406">@@@@@@@@@%@#@@%%@@@%###%@%==+***#+%@++++##*@@%%@@@@@#@@@@@@@@@@@</tspan>
+<tspan x="15" y="418">@@@@@@@@@@@%%@#%@*+*%@+=@@*%@@@%%@@@#*+*=#@+#*#@@#@##@@@@@@@@@@@</tspan>
+<tspan x="15" y="430">@@@@@@@@@@@@*@##@@%*%=+*@%%%%@@%%@@@%#*+#-#%@@%%@##%@@@@@@@@@@@@</tspan>
+<tspan x="15" y="442">@@@@@@@@@@@@@%#*##*@=++=@@%-+@=-*@@@+=@++*=@***#@*#%%@@@@@@@@@@@</tspan>
+<tspan x="15" y="454">@@@@@@@@@@@@@@*+@@%@-*+*@%@-#*=-*@#@++@++*-@@@@%#****##%@@@@@@@@</tspan>
+<tspan x="15" y="466">@@@@@@@@@@@@@@#=%=#@=++*%=+=@++=*@*+=#%=*=+@*=*=*##**##%@@@@@@@@</tspan>
 </text>
 <text x="390" y="35" fill="#c9d1d9" xml:space="preserve">
 <tspan x="390" y="35"><tspan fill="#ffa657">Soldier-002@github</tspan><tspan fill="#c9d1d9"> —————————————————————————————————————————</tspan></tspan>
@@ -47,17 +47,14 @@
 <tspan x="390" y="215"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Langages.Parlés</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ...... </tspan><tspan fill="#a5d6ff">Français, Anglais, Russe, Espagnol</tspan></tspan>
 <tspan x="390" y="255"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Projets.Web</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ............... </tspan><tspan fill="#a5d6ff">Site d'un cabinet d'orthoptie</tspan></tspan>
 <tspan x="390" y="275"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Projets.Jeu</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ..................... </tspan><tspan fill="#a5d6ff">Tireur d'élite (Roblox)</tspan></tspan>
-<tspan x="390" y="315"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Sports</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ................ </tspan><tspan fill="#a5d6ff">Lutte, MMA, Muay thaï, Judo, Boxe</tspan></tspan>
-<tspan x="390" y="335"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Palmarès</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ............. </tspan><tspan fill="#a5d6ff">Finale France de lutte libre (U17)</tspan></tspan>
-<tspan x="390" y="355"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Loisirs</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ............................. </tspan><tspan fill="#a5d6ff">Musique, jeux vidéo</tspan></tspan>
-<tspan x="390" y="395"><tspan fill="#c9d1d9">- Contact ——————————————————————————————————————————————————</tspan></tspan>
-<tspan x="390" y="415"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Site</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> .............................. </tspan><tspan fill="#a5d6ff">soldier-002.github.io</tspan></tspan>
-<tspan x="390" y="435"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">LinkedIn</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ................................... </tspan><tspan fill="#a5d6ff">Cody Sanchez</tspan></tspan>
-<tspan x="390" y="455"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Instagram</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ..................................... </tspan><tspan fill="#a5d6ff">@cody.shz</tspan></tspan>
-<tspan x="390" y="475"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">GitHub</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ...................................... </tspan><tspan fill="#a5d6ff">Soldier-002</tspan></tspan>
-<tspan x="390" y="515"><tspan fill="#c9d1d9">- Statistiques GitHub ——————————————————————————————————————</tspan></tspan>
-<tspan x="390" y="535"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Dépôts</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ............................... </tspan><tspan fill="#a5d6ff">3  (contribué à 1)</tspan></tspan>
-<tspan x="390" y="555"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Étoiles</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ............................................... </tspan><tspan fill="#a5d6ff">0</tspan></tspan>
-<tspan x="390" y="575"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Commits</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> .............................................. </tspan><tspan fill="#a5d6ff">25</tspan></tspan>
-<tspan x="390" y="595"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Abonnés</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ............................................... </tspan><tspan fill="#a5d6ff">0</tspan></tspan>
+<tspan x="390" y="315"><tspan fill="#c9d1d9">- Contact ——————————————————————————————————————————————————</tspan></tspan>
+<tspan x="390" y="335"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Site</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> .............................. </tspan><tspan fill="#a5d6ff">soldier-002.github.io</tspan></tspan>
+<tspan x="390" y="355"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">LinkedIn</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ................................... </tspan><tspan fill="#a5d6ff">Cody Sanchez</tspan></tspan>
+<tspan x="390" y="375"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Instagram</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ..................................... </tspan><tspan fill="#a5d6ff">@cody.shz</tspan></tspan>
+<tspan x="390" y="395"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">GitHub</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ...................................... </tspan><tspan fill="#a5d6ff">Soldier-002</tspan></tspan>
+<tspan x="390" y="435"><tspan fill="#c9d1d9">- Statistiques GitHub ——————————————————————————————————————</tspan></tspan>
+<tspan x="390" y="455"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Dépôts</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ............................... </tspan><tspan fill="#a5d6ff">5  (contribué à 1)</tspan></tspan>
+<tspan x="390" y="475"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Étoiles</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ............................................... </tspan><tspan fill="#a5d6ff">0</tspan></tspan>
+<tspan x="390" y="495"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Commits</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> .............................................. </tspan><tspan fill="#a5d6ff">25</tspan></tspan>
+<tspan x="390" y="515"><tspan fill="#c9d1d9">. </tspan><tspan fill="#ffa657">Abonnés</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#616e7f"> ............................................... </tspan><tspan fill="#a5d6ff">0</tspan></tspan>
 </text></svg>
