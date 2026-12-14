@@ -24,14 +24,14 @@ INFOS = [
     None,
     ("Langages.Web", "HTML, CSS, JavaScript"),
     ("Langages.Autres", "Python, Luau"),
-    ("Langages.Parlés", "Français"),
+    ("Langages.Parlés", "Français, Anglais, Russe, Espagnol"),
     None,
     ("Projets.Web", "Site d'un cabinet d'orthoptie"),
     ("Projets.Jeu", "Tireur d'élite (Roblox)"),
     None,
     ("Sports", "Lutte, MMA, Muay thaï, Judo, Boxe"),
     ("Palmarès", "Finale France de lutte libre (U17)"),
-    ("Loisirs", "Paddle, musique, jeux vidéo"),
+    ("Loisirs", "Musique, jeux vidéo"),
 ]
 
 CONTACT = [
