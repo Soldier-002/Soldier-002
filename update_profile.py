@@ -28,10 +28,6 @@ INFOS = [
     None,
     ("Projets.Web", "Site d'un cabinet d'orthoptie"),
     ("Projets.Jeu", "Tireur d'élite (Roblox)"),
-    None,
-    ("Sports", "Lutte, MMA, Muay thaï, Judo, Boxe"),
-    ("Palmarès", "Finale France de lutte libre (U17)"),
-    ("Loisirs", "Musique, jeux vidéo"),
 ]
 
 CONTACT = [
