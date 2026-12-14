@@ -16,20 +16,28 @@ from xml.sax.saxutils import escape
 PSEUDO = "Soldier-002"  # ton nom d'utilisateur GitHub
 
 INFOS = [
-    ("OS", "Windows 11"),
+    ("OS", "Windows 11, Kali Linux, Linux"),
     ("Uptime", "{uptime}"),  # calculé automatiquement depuis la création du compte
-    ("Rôle", "Développeur web & jeux"),
+    ("Rôle", "Étudiant en cybersécurité"),
+    ("École", "Guardia Cybersecurity School"),
+    ("Aussi", "Développeur web & jeux"),
     None,
     ("Langages.Web", "HTML, CSS, JavaScript"),
-    ("Langages.Autres", "Python"),
+    ("Langages.Autres", "Python, Luau"),
     ("Langages.Parlés", "Français"),
     None,
-    ("Loisirs.Code", "Sites web, jeux"),
-    ("Loisirs.Autres", "Jeux vidéo, musique"),
+    ("Projets.Web", "Site d'un cabinet d'orthoptie"),
+    ("Projets.Jeu", "Tireur d'élite (Roblox)"),
+    None,
+    ("Sports", "Lutte, MMA, Muay thaï, Judo, Boxe"),
+    ("Palmarès", "Finale France de lutte libre (U17)"),
+    ("Loisirs", "Paddle, musique, jeux vidéo"),
 ]
 
 CONTACT = [
     ("Site", "soldier-002.github.io"),
+    ("LinkedIn", "Cody Sanchez"),
+    ("Instagram", "@cody.shz"),
     ("GitHub", PSEUDO),
 ]
 
@@ -206,6 +214,7 @@ def generer_svg(lignes, couleurs):
     hauteur_ligne = 20
     hauteur_ligne_art = 12  # le portrait est écrit plus petit pour garder les détails
     hauteur = max(len(art) * hauteur_ligne_art, len(lignes) * hauteur_ligne) + 40
+    decalage_art = 30 + max(len(lignes) * hauteur_ligne - len(art) * hauteur_ligne_art, 0) // 2
 
     morceaux = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="985" height="{hauteur}" '
@@ -215,7 +224,7 @@ def generer_svg(lignes, couleurs):
         f'<text x="15" y="30" fill="{couleurs["texte"]}" font-size="10px" xml:space="preserve">',
     ]
     for i, ligne in enumerate(art):
-        morceaux.append(f'<tspan x="15" y="{30 + i * hauteur_ligne_art}">{escape(ligne)}</tspan>')
+        morceaux.append(f'<tspan x="15" y="{decalage_art + i * hauteur_ligne_art}">{escape(ligne)}</tspan>')
     morceaux.append("</text>")
 
     morceaux.append(f'<text x="390" y="35" fill="{couleurs["texte"]}" xml:space="preserve">')
